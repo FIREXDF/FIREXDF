@@ -11,7 +11,7 @@
 
 <div align="left">
 
-<img src="icons?i=ae,pr,davinci,figma,affinity" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ae,pr,davinci,figma,affinity" />
 
 <br>
 
@@ -19,7 +19,7 @@
 
 <br>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=zed" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=vscode" />
 
 <br>
 
