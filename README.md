@@ -69,6 +69,4 @@ Nothing planned for now.
 
 <div align="center">
 
-<img src="https://count.nett.moe/get/firexdf/img?theme=moebooru"/>
-
-</div>
+![moe counter](https://count.getloli.com/@firexdf?theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
